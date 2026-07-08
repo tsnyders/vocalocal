@@ -1,0 +1,24 @@
+{
+  "hotkey": "ctrl+shift+space",
+  "cleanup_toggle_hotkey": "ctrl+alt+f9",
+  "whisper_model": "small",
+  "device": "cpu",
+  "compute_type": "int8",
+  "language": null,
+  "injection": "paste",
+  "beeps": true,
+  "overlay": {
+    "enabled": true,
+    "position": "bottom-center",
+    "offset_y": 72,
+    "theme": "auto"
+  },
+  "cleanup": {
+    "enabled": true,
+    "ollama_url": "http://localhost:11434",
+    "model": "gemma3:4b",
+    "num_ctx": 2048,
+    "keep_alive": "30m",
+    "timeout_seconds": 60
+  }
+}
